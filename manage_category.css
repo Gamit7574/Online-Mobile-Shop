@@ -1,0 +1,105 @@
+:root {
+        --primary: #F59E0B;
+        --primary-dark: #D97706;
+        --secondary: #1E40AF;
+        --secondary-light: #3B82F6;
+        --dark: #1F2937;
+        --light: #F9FAFB;
+        --white: #ffffff;
+        --danger: #DC2626;
+        --danger-dark: #B91C1C;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, var(--light), var(--primary));
+        padding: 30px;
+        color: var(--dark);
+        margin: 0;
+    }
+
+    .container {
+        max-width: 700px;
+        margin: auto;
+        background: var(--white);
+        padding: 35px 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+        margin-bottom: 25px;
+        font-size: 28px;
+        color: var(--secondary);
+        text-align: center;
+    }
+
+    input[type="text"] {
+        padding: 10px;
+        margin: 6px 5px 6px 0;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        width: 200px;
+    }
+
+    button {
+        padding: 10px 18px;
+        margin-right: 6px;
+        border: none;
+        border-radius: 6px;
+        background-color: var(--primary);
+        color: var(--white);
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    button:hover {
+        background-color: var(--primary-dark);
+        transform: translateY(-2px);
+    }
+
+    .msg {
+        margin-top: 15px;
+        color: green;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    ul {
+        margin-top: 30px;
+        padding-left: 0;
+        list-style: none;
+    }
+
+    li {
+        margin-bottom: 18px;
+        padding: 12px 16px;
+        background: var(--light);
+        border-left: 6px solid var(--secondary);
+        border-radius: 8px;
+    }
+
+    form.inline {
+        display: inline-block;
+        margin-left: 10px;
+    }
+
+    a {
+        text-decoration: none;
+        color: var(--secondary);
+        font-weight: bold;
+    }
+
+    a:hover {
+        color: var(--secondary-light);
+        text-decoration: underline;
+    }
+
+    .danger-button {
+        background-color: var(--danger);
+    }
+
+    .danger-button:hover {
+        background-color: var(--danger-dark);
+    }

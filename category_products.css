@@ -1,0 +1,190 @@
+:root {
+        --primary: #F59E0B;
+        --primary-dark: #D97706;
+        --secondary: #1E40AF;
+        --secondary-light: #3B82F6;
+        --dark: #1F2937;
+        --light: #F9FAFB;
+        --white: #ffffff;
+        --danger: #DC2626;
+        --danger-dark: #B91C1C;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, var(--light), var(--primary));
+        margin: 0;
+        padding: 30px;
+        color: var(--dark);
+    }
+
+    .container {
+        max-width: 900px;
+        background: var(--white);
+        margin: auto;
+        padding: 35px 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 35px;
+        color: var(--secondary);
+        font-size: 28px;
+    }
+
+    label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: var(--dark);
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="file"],
+    select {
+        width: 100%;
+        padding: 10px 14px;
+        font-size: 15px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        transition: border-color 0.3s;
+        box-sizing: border-box;
+    }
+
+    input[type="submit"], button {
+        background-color: var(--primary);
+        color: var(--white);
+        font-weight: bold;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    input[type="submit"]:hover,
+    button:hover {
+        background-color: var(--primary-dark);
+        transform: translateY(-2px);
+    }
+
+    .btn-danger {
+        background-color: var(--danger) !important;
+    }
+
+    .btn-danger:hover {
+        background-color: var(--danger-dark) !important;
+    }
+
+    .btn-secondary {
+        background-color: var(--secondary);
+    }
+
+    .btn-secondary:hover {
+        background-color: var(--secondary-light);
+    }
+
+    .form-row {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 15px;
+    }
+
+    .form-group {
+        flex: 1;
+        min-width: 180px;
+    }
+
+    .message {
+        padding: 12px 20px;
+        border-radius: 8px;
+        margin-bottom: 25px;
+        font-weight: 600;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .error {
+        background-color: #fdecea;
+        color: var(--danger-dark);
+        border: 1px solid var(--danger);
+    }
+
+    .success {
+        background-color: #ecfdf5;
+        color: #059669;
+        border: 1px solid #10b981;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 25px;
+        font-size: 15px;
+    }
+
+    th, td {
+        text-align: center;
+        padding: 12px 15px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background-color: var(--light);
+        color: var(--secondary);
+    }
+
+    img.product-img {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .price-input {
+        width: 90px;
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    .inline-forms, .remove-form {
+        display: flex;
+        gap: 15px;
+        align-items: flex-end;
+        flex-wrap: wrap;
+    }
+
+    .inline-forms > div,
+    .remove-form > div {
+        flex: 1;
+        min-width: 150px;
+    }
+
+    .back {
+        display: inline-block;
+        margin-top: 40px;
+        text-decoration: none;
+        color: var(--secondary);
+        font-weight: 600;
+        font-size: 16px;
+        transition: color 0.3s ease;
+    }
+
+    .back:hover {
+        color: var(--secondary-light);
+        text-decoration: underline;
+    }
+
+    @media (max-width: 650px) {
+        .form-row, .inline-forms, .remove-form {
+            flex-direction: column;
+        }
+    }
